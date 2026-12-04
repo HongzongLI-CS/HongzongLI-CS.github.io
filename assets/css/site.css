@@ -209,6 +209,12 @@ li {
   padding-left: 21px;
 }
 
+.author-key {
+  margin-bottom: 1em;
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
 .paper-title {
   margin-bottom: 2px;
   color: var(--heading);
@@ -218,6 +224,64 @@ li {
 .publications p:not(.paper-title) {
   color: var(--muted);
   margin-bottom: 12px;
+}
+
+#news em,
+.publications em {
+  font-style: normal;
+}
+
+#service h4 {
+  margin: 0 0 0.3em;
+  color: var(--muted);
+  font-size: 0.95em;
+  font-weight: 600;
+}
+
+.journal-list {
+  columns: 2 18rem;
+  column-gap: 2rem;
+}
+
+.journal-list li {
+  break-inside: avoid;
+}
+
+.mentees {
+  list-style: none;
+  padding: 0;
+}
+
+.mentees li {
+  margin: 0;
+  padding: 0.6em 0;
+}
+
+.mentees li + li {
+  border-top: 1px solid var(--line);
+}
+
+.mentee-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  column-gap: 1em;
+  color: var(--heading);
+}
+
+.mentee-heading span,
+.mentee-affiliation {
+  color: var(--muted);
+  font-size: 0.93em;
+}
+
+.mentee-heading span {
+  font-variant-numeric: tabular-nums;
+}
+
+.mentees p {
+  margin: 0.15em 0 0;
 }
 
 footer {
@@ -244,7 +308,7 @@ footer {
   }
 }
 
-@media print, screen and (max-width: 960px) {
+@media print, screen and (max-width: 1000px) {
   .wrapper {
     width: auto;
     margin: 0;
